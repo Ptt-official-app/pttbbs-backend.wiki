@@ -2,7 +2,7 @@ MongoDB 有著以下 features:
 
 1. 以 json 來表示 data.
 2. SQL 人眼裡的 NoSQL (不需要先訂 schema, document 裡可以隨時加新的 columns～)
-3. 使用 radix-tree 做 indexing. 所以可以有 $lt / $gte 這樣子的 operators.
+3. 使用 B-tree 做 indexing. 所以可以有 $lt / $gte 這樣子的 operators. (https://docs.mongodb.com/manual/indexes/)
 4. find 的 return 是 iterator. 所以可以再拿 iterator 再做 within-db / cross-collection 的 join.
    然後最後再 eval. 如果 find 的過程都是有合適的 indexing 的話. mongo 可以利用如此方式達到 O(nlogn) 的 join. (logn 是因為是 radix-tree 做 indexing)
 5. 容易 horizontally-scalable. 包含著 replica / sharding 的機制. replica 使用 raft 選 leader.
