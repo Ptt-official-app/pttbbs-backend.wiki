@@ -13,6 +13,10 @@ Design
 * 會多 ${BBSHOME}/${USERHOME}/.PASSWD2. UserLevel2 暫時放在這裡.
 * n 天內 (n = 100) 最多只能換一次.
 
+TODO
+---
+* 在 attempt-change-password / attempt-change-email / attempt-set-id-email 做 2FA.
+
 Implementation
 ---
 implementation 的 demo 可以在 https://www.devptt.site 裡看到～
