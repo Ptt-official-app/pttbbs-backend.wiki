@@ -1,5 +1,14 @@
 https://github.com/Ptt-official-app/go-pttbbs/issues/79
 
+2021-04-19 update:
+---
+
+c-pttbbs 有新的 ptt 帳號認證機制 
+
+https://github.com/ptt/pttbbs/commit/5715b35f510f48eb5092d32882f1aa09181dc3a1
+
+將 follow c-pttbbs 的新的 ptt 帳號認證機制.
+
 Design
 ---
 分成聯絡 email 和 認證 email:
